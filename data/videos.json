@@ -1182,5 +1182,95 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126220504495542736/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2126220504495542736"
+ },
+ {
+  "id": "2126745186718126375",
+  "title": "Comparison of DeepSeek and Hy4 on a fight prompt",
+  "title_zh": "DeepSeek与Hy4在对战提示词下的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "OmedVibeCodes",
+   "name": "OmedTheVibeCoder"
+  },
+  "postUrl": "https://x.com/OmedVibeCodes/status/2126745186718126375",
+  "createdAt": "2026-11-28T18:29:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126745186718126375/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126745186718126375/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2126745186718126375"
+ },
+ {
+  "id": "2126861280329744751",
+  "title": "Live inference speed test of Tencent Hy4-Flash",
+  "title_zh": "Tencent Hy4-Flash的实时推理速度测试",
+  "category": "ui-demo",
+  "author": {
+   "handle": "Italianclownz",
+   "name": "Carlo"
+  },
+  "postUrl": "https://x.com/Italianclownz/status/2126861280329744751",
+  "createdAt": "2026-11-29T02:10:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126861280329744751/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126861280329744751/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2126861280329744751"
+ },
+ {
+  "id": "2126926632338227476",
+  "title": "A playable pixel-art survival game in HTML",
+  "title_zh": "单HTML文件的像素风生存游戏",
+  "category": "game",
+  "author": {
+   "handle": "itsfazley",
+   "name": "Fazley | AI Lab"
+  },
+  "postUrl": "https://x.com/itsfazley/status/2126926632338227476",
+  "createdAt": "2026-11-29T06:30:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126926632338227476/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2126926632338227476/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2126926632338227476"
+ },
+ {
+  "id": "2127281612224405770",
+  "title": "Four local models generating Three.js 3D scenes",
+  "title_zh": "四个本地模型生成 Three.js 3D 场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Jerry_Galaxy",
+   "name": "Jerry Xiong"
+  },
+  "postUrl": "https://x.com/Jerry_Galaxy/status/2127281612224405770",
+  "createdAt": "2026-11-30T06:00:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127281612224405770/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127281612224405770/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2127281612224405770"
+ },
+ {
+  "id": "2127867798064132295",
+  "title": "Building and solving a Canvas 2D Rubik's cube",
+  "title_zh": "在 Tandem 中构建并还原 3D 魔方",
+  "category": "3d-scene",
+  "author": {
+   "handle": "0xBakeer",
+   "name": "0xBakeer"
+  },
+  "postUrl": "https://x.com/0xBakeer/status/2127867798064132295",
+  "createdAt": "2026-12-01T20:49:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127867798064132295/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127867798064132295/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2127867798064132295"
  }
 ]
