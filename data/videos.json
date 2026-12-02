@@ -140,7 +140,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2122350545977618841/video.mp4",
   "promptShared": true,
   "promptText": "刚刚再次测评了一下 腾讯混元今天的新模型HY4 flash！\n\n我拿 GP6.1 sol 跟他 做了1版\n\n提示词都一下的：创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画。\n\n画面你们看了也知道 😂\n\nHY4 flash 和豆包一个级别\n\n好在，目前是免费的\n\n它的核心参数如下\n\n总参数：2240 亿\n激活参数：120 亿\n上下文：100 万 Token\n推理速度：超过 150 Token/s\n支持多模态输入\n\n综合来说，在低成本这方面来说，性价比还是蛮高的",
-  "featured": 6,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2122350545977618841/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2122350545977618841"
  },
@@ -1256,6 +1256,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2127281612224405770"
  },
  {
+  "id": "2127846664996053073",
+  "title": "Voxel pagoda garden generated in Three.js",
+  "title_zh": "Three.js 生成的体素宝塔庭院",
+  "category": "3d-scene",
+  "author": {
+   "handle": "aartiles24",
+   "name": "Alfredo Artiles 🇨🇺"
+  },
+  "postUrl": "https://x.com/aartiles24/status/2127846664996053073",
+  "createdAt": "2026-12-01T19:25:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127846664996053073/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127846664996053073/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2127846664996053073"
+ },
+ {
   "id": "2127867798064132295",
   "title": "Building and solving a Canvas 2D Rubik's cube",
   "title_zh": "在 Tandem 中构建并还原 3D 魔方",
@@ -1272,5 +1290,42 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2127867798064132295/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2127867798064132295"
+ },
+ {
+  "id": "2128081763117539548",
+  "title": "Sample animations created with Tencent Hy4 Flash",
+  "title_zh": "Tencent Hy4 Flash 制作的测试动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "0xBakeer",
+   "name": "0xBakeer"
+  },
+  "postUrl": "https://x.com/0xBakeer/status/2128081763117539548",
+  "createdAt": "2026-12-02T11:00:04.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128081763117539548/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128081763117539548/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128081763117539548"
+ },
+ {
+  "id": "2128155193166721325",
+  "title": "Minecraft style game created in Three.js",
+  "title_zh": "Three.js 制作的类 Minecraft 游戏",
+  "category": "game",
+  "author": {
+   "handle": "IshanJX",
+   "name": "Ishan"
+  },
+  "postUrl": "https://x.com/IshanJX/status/2128155193166721325",
+  "createdAt": "2026-12-02T15:51:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128155193166721325/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Hydrogen + Claude Haiku 5.5 + Hy4 Flash ,Just Testing ACP Flow.\n\n\"Make A Minecraft Like Game In Three.js\".\n\nThese Three Coordinated And Worked Together To Make This ,I Know Not Something Too Good.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128155193166721325/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128155193166721325"
  }
 ]

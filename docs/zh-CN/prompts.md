@@ -2,13 +2,13 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 14 条 Hy4 Flash 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Hy4 Flash 一键 **复刻**。第一次写 Hy4 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
+共 15 条 Hy4 Flash 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Hy4 Flash 一键 **复刻**。第一次写 Hy4 Flash 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (3)
 - [动效](#motion-graphics) (1)
-- [游戏](#game) (1)
+- [游戏](#game) (2)
 - [测试对比](#comparison) (9)
 
 <a id="3d-scene"></a>
@@ -133,6 +133,18 @@ Download WorkBuddy, open the model picker, select Hy4 flash.
 Try it before everyone else does.
 
 Link:
+```
+
+### Three.js 制作的类 Minecraft 游戏
+
+[@IshanJX](https://x.com/IshanJX/status/2128155193166721325) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128155193166721325/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128155193166721325?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-hy4-flash&utm_content=prompt-index)
+
+```text
+Gemini 4 Hydrogen + Claude Haiku 5.5 + Hy4 Flash ,Just Testing ACP Flow.
+
+"Make A Minecraft Like Game In Three.js".
+
+These Three Coordinated And Worked Together To Make This ,I Know Not Something Too Good.
 ```
 
 <a id="comparison"></a>

@@ -2,13 +2,13 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-14 Hy4 Flash videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Hy4 Flash on SandBase Lab. New to prompting Hy4 Flash? Start with the [prompt guide](prompt-guide.md).
+15 Hy4 Flash videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Hy4 Flash on SandBase Lab. New to prompting Hy4 Flash? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (3)
 - [Motion graphics](#motion-graphics) (1)
-- [Games](#game) (1)
+- [Games](#game) (2)
 - [Tests & comparisons](#comparison) (9)
 
 <a id="3d-scene"></a>
@@ -133,6 +133,18 @@ Download WorkBuddy, open the model picker, select Hy4 flash.
 Try it before everyone else does.
 
 Link:
+```
+
+### Minecraft style game created in Three.js
+
+[@IshanJX](https://x.com/IshanJX/status/2128155193166721325) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-hydrogen/2128155193166721325/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128155193166721325?utm_source=github&utm_medium=docs&utm_campaign=awesome-hy4-flash&utm_content=prompt-index)
+
+```text
+Gemini 4 Hydrogen + Claude Haiku 5.5 + Hy4 Flash ,Just Testing ACP Flow.
+
+"Make A Minecraft Like Game In Three.js".
+
+These Three Coordinated And Worked Together To Make This ,I Know Not Something Too Good.
 ```
 
 <a id="comparison"></a>
