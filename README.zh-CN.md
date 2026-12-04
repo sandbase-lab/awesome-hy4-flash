@@ -2,13 +2,13 @@
 
 [English](README.md) · 简体中文
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-73-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-15-green)](docs/zh-CN/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/tencent/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-74-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-15-green)](docs/zh-CN/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/tencent/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash)
 
 [![Awesome Hy4 Flash：视频、提示词、教程和模型对比](assets/banner.png)](https://www.sandbase.ai/lab/ai-videos/hy4-flash?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=banner)
 
 精选 **Hy4 Flash 案例**合集：用 Hy4-Flash（腾讯混元 Hy4 系列中性价比更高的一档，2026 年 11 月 16 日发布）做出的视频、提示词和演示。包括 Three.js 与 SVG 场景、2D 动画、3D 模型、浏览器平台跳跃游戏和可以直接玩的游戏，大多是模型根据提示词写成的单文件网页，均注明作者并链接原帖。
 
-共 **73 条视频**，来自 **61 位创作者** · **15 条**附作者提示词 · 每天从 [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/hy4-flash?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=stats) 同步
+共 **74 条视频**，来自 **62 位创作者** · **15 条**附作者提示词 · 每天从 [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/hy4-flash?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=stats) 同步
 
 ## 从这里开始
 
@@ -31,7 +31,7 @@
 - [游戏](#game) (14)
 - [产品界面](#ui-demo) (4)
 - [图表图解](#data-viz) (1)
-- [讲解](#explainer) (3)
+- [讲解](#explainer) (4)
 - [测试对比](#comparison) (34)
 - [用 Hy4 Flash 复刻视频](#recreate)
 - [常见问题](#faq)
@@ -120,6 +120,7 @@
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2122494161236451618/video.mp4"><img src="previews/2122494161236451618.webp" alt="AI行业新闻与监管动态播报" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2122494161236451618?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>AI行业新闻与监管动态播报</b></a><br><sub><a href="https://x.com/Romka2x/status/2122494161236451618">@Romka2x</a> · 2:28</sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2123802675464560700/video.mp4"><img src="previews/2123802675464560700.webp" alt="韩国防范AI作弊及谷歌轨道测试等AI新闻播报" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2123802675464560700?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>韩国防范AI作弊及谷歌轨道测试等AI新闻播报</b></a><br><sub><a href="https://x.com/Romka2x/status/2123802675464560700">@Romka2x</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2123802964661809425/video.mp4"><img src="previews/2123802964661809425.webp" alt="关于考试改革与AI测试的新闻播报" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2123802964661809425?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>关于考试改革与AI测试的新闻播报</b></a><br><sub><a href="https://x.com/Romka2x/status/2123802964661809425">@Romka2x</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2128560046992740431/video.mp4"><img src="previews/2128560046992740431.webp" alt="AI编排器的架构设计规则" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128560046992740431?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>AI编排器的架构设计规则</b></a><br><sub><a href="https://x.com/fumik0_/status/2128560046992740431">@fumik0_</a></sub></td></tr>
 </table>
 
 <a id="comparison"></a>
@@ -149,7 +150,7 @@
 
 </details>
 
-**[在 SandBase Lab 查看全部 73 条 →](https://www.sandbase.ai/lab/ai-videos/hy4-flash?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=section)**
+**[在 SandBase Lab 查看全部 74 条 →](https://www.sandbase.ai/lab/ai-videos/hy4-flash?lang=zh-CN&utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=section)**
 
 <a id="recreate"></a>
 

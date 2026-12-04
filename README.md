@@ -2,13 +2,13 @@
 
 English · [简体中文](README.zh-CN.md)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-73-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-15-green)](docs/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/tencent/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Videos](https://img.shields.io/badge/videos-74-blue)](#contents) [![Prompts](https://img.shields.io/badge/prompts-15-green)](docs/prompts.md) [![Sync](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml/badge.svg)](https://github.com/sandbase-lab/awesome-hy4-flash/actions/workflows/sync.yml) [![Run on SandBase](https://img.shields.io/badge/run%20on-SandBase-black)](https://www.sandbase.ai/model/tencent/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash)
 
 [![Awesome Hy4 Flash: videos, prompts, tutorial and model comparison](assets/banner.png)](https://www.sandbase.ai/lab/ai-videos/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=banner)
 
 A curated list of **Hy4 Flash examples**: videos, prompts and demos made with Hy4-Flash, the cost-efficient tier of Tencent Hunyuan's Hy4 family, announced on November 16, 2026. Three.js and SVG scenes, 2D animation, 3D models, browser platformers and playable games, most of them written as one self-contained HTML page from a prompt, each one credited to its creator and linked to the original post.
 
-**73 videos** from **61 creators** · **15** with the creator's prompt · synced daily from [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=stats)
+**74 videos** from **62 creators** · **15** with the creator's prompt · synced daily from [SandBase Lab](https://www.sandbase.ai/lab/ai-videos/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=stats)
 
 ## Start here
 
@@ -31,7 +31,7 @@ A curated list of **Hy4 Flash examples**: videos, prompts and demos made with Hy
 - [Games](#game) (14)
 - [Product UI](#ui-demo) (4)
 - [Charts & diagrams](#data-viz) (1)
-- [Explainers](#explainer) (3)
+- [Explainers](#explainer) (4)
 - [Tests & comparisons](#comparison) (34)
 - [Recreate a video with Hy4 Flash](#recreate)
 - [FAQ](#faq)
@@ -120,6 +120,7 @@ Click a preview to play the video. Click a title for the post, the prompt and **
 
 <table>
 <tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2122494161236451618/video.mp4"><img src="previews/2122494161236451618.webp" alt="Weekly AI news roundup and regulatory updates" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2122494161236451618?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>Weekly AI news roundup and regulatory updates</b></a><br><sub><a href="https://x.com/Romka2x/status/2122494161236451618">@Romka2x</a> · 2:28</sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2123802675464560700/video.mp4"><img src="previews/2123802675464560700.webp" alt="AI news roundup on exam cheating and orbital tests" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2123802675464560700?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>AI news roundup on exam cheating and orbital tests</b></a><br><sub><a href="https://x.com/Romka2x/status/2123802675464560700">@Romka2x</a></sub></td><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2123802964661809425/video.mp4"><img src="previews/2123802964661809425.webp" alt="AI news report on exam overhauls and testing" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2123802964661809425?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>AI news report on exam overhauls and testing</b></a><br><sub><a href="https://x.com/Romka2x/status/2123802964661809425">@Romka2x</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://www.sandbase.ai/lab/media/x/hy4-flash/2128560046992740431/video.mp4"><img src="previews/2128560046992740431.webp" alt="Architecture rules for an AI orchestrator" width="100%"></a><br><a href="https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128560046992740431?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=card"><b>Architecture rules for an AI orchestrator</b></a><br><sub><a href="https://x.com/fumik0_/status/2128560046992740431">@fumik0_</a></sub></td></tr>
 </table>
 
 <a id="comparison"></a>
@@ -149,7 +150,7 @@ Click a preview to play the video. Click a title for the post, the prompt and **
 
 </details>
 
-**[See all 73 on SandBase Lab →](https://www.sandbase.ai/lab/ai-videos/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=section)**
+**[See all 74 on SandBase Lab →](https://www.sandbase.ai/lab/ai-videos/hy4-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-hy4-flash&utm_content=section)**
 
 <a id="recreate"></a>
 
