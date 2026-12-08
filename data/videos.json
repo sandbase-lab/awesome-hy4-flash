@@ -202,24 +202,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2122429321151435237"
  },
  {
-  "id": "2122481844578881884",
-  "title": "One-shot model performance comparison",
-  "title_zh": "单次提示词模型生成效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "ItsmeAjayKV",
-   "name": "AJ"
-  },
-  "postUrl": "https://x.com/ItsmeAjayKV/status/2122481844578881884",
-  "createdAt": "2026-11-17T00:08:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2122481844578881884/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2122481844578881884/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2122481844578881884"
- },
- {
   "id": "2122484469215158409",
   "title": "3D visual benchmark across two AI models",
   "title_zh": "两款AI模型的3D视觉效果对比",
@@ -1329,13 +1311,31 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128155193166721325"
  },
  {
+  "id": "2128223988564553880",
+  "title": "Running Hy4-Flash on dual V100 GPUs",
+  "title_zh": "在双V100显卡上运行Hy4-Flash测试",
+  "category": "ui-demo",
+  "author": {
+   "handle": "JensenLovesAI",
+   "name": "Give Me Your RAM You Peasant!"
+  },
+  "postUrl": "https://x.com/JensenLovesAI/status/2128223988564553880",
+  "createdAt": "2026-12-02T20:25:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128223988564553880/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128223988564553880/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128223988564553880"
+ },
+ {
   "id": "2128560046992740431",
   "title": "Architecture rules for an AI orchestrator",
   "title_zh": "AI编排器的架构设计规则",
   "category": "explainer",
   "author": {
    "handle": "fumik0_",
-   "name": "Fumik0_"
+   "name": "Fumi"
   },
   "postUrl": "https://x.com/fumik0_/status/2128560046992740431",
   "createdAt": "2026-12-03T18:40:36.000Z",
@@ -1345,5 +1345,59 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128560046992740431/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128560046992740431"
+ },
+ {
+  "id": "2128611708461551994",
+  "title": "A 3D scene built with Hy4 Flash",
+  "title_zh": "使用 Hy4 Flash 构建的三维场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "filicroval",
+   "name": "filipe"
+  },
+  "postUrl": "https://x.com/filicroval/status/2128611708461551994",
+  "createdAt": "2026-12-03T22:05:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128611708461551994/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2128611708461551994/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2128611708461551994"
+ },
+ {
+  "id": "2130165477720637885",
+  "title": "Beach scene comparison between Qwen4-35B and Hy4-Flash",
+  "title_zh": "Qwen4-35B 与 Hy4-Flash 海滩场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "ItsmeAjayKV",
+   "name": "AJ"
+  },
+  "postUrl": "https://x.com/ItsmeAjayKV/status/2130165477720637885",
+  "createdAt": "2026-12-08T05:00:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2130165477720637885/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2130165477720637885/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2130165477720637885"
+ },
+ {
+  "id": "2130322815060672824",
+  "title": "A 3D floating sky island",
+  "title_zh": "三维浮空岛屿场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "beingsalluu",
+   "name": "SALLU"
+  },
+  "postUrl": "https://x.com/beingsalluu/status/2130322815060672824",
+  "createdAt": "2026-12-08T15:25:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/hy4-flash/2130322815060672824/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/hy4-flash/2130322815060672824/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/hy4-flash/2130322815060672824"
  }
 ]
